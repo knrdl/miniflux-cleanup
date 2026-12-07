@@ -1,4 +1,4 @@
 github.com/gorilla/mux v1.8.1 h1:TuBL49tXwgrFYWhqrNgrUNEY92u81SPhu7sTdzQEiWY=
 github.com/gorilla/mux v1.8.1/go.mod h1:AKf9I4AEqPTmMytcMc0KkNouC66V3BtZ4qD5fmWSiMQ=
-miniflux.app/v2 v2.3.5 h1:Ani/5wcX3WMSGiAD6oLHzV0Ns8CoAXfTCMIZz3D7PrU=
-miniflux.app/v2 v2.3.5/go.mod h1:tXj1Z+pEgKwqrmrZOt/dydDxH+9e43qPHrCr+KF2BiI=
+miniflux.app/v2 v2.3.6 h1:OxSSQf5GCG+HrmJ5s/rMYlXw9baoA/YJRkjIb1SND2k=
+miniflux.app/v2 v2.3.6/go.mod h1:tZLuBA4yGXkaD8T2eIf9Wmzlxl8GNAciTM0RMh8aEN8=
